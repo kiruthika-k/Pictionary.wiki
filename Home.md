@@ -29,3 +29,13 @@
        * assume current state of canvas captures all information of previous dialog
 ![](https://github.com/kiruthika-k/Pictionary/blob/master/git_wiki/codraw_img.PNG)
 * cross-talk training and evaluation protocol
+  * A pair of agents can get perfect score by using a communication not resembling natural language.
+  * co-adaptation due to:
+      * using training data as code book (seen in nearest neighbor method)
+      * in RL joint training causes co-adaptation
+  * limiting co-adaptation:
+      * crosstalk -  training data split in half => joint training process for each agent separately on each half of data but evaluation cross pairs these separately trained agents.
+      * => learning generalizable language
+![](https://github.com/kiruthika-k/Pictionary/blob/master/git_wiki/codraw_img2.PNG)
+
+#### Differrence from pictionary
