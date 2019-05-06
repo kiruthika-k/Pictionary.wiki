@@ -27,5 +27,5 @@
   * Neural Network
        * teller's most recent message => bidirectional LSTM => feedforward neural network => action
        * assume current state of canvas captures all information of previous dialog
-![](D:\Kiruthika\iiit\Pictionary\git_wiki)
+![](https://github.com/kiruthika-k/Pictionary/blob/master/git_wiki/codraw_img.PNG)
 * cross-talk training and evaluation protocol
