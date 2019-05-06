@@ -7,6 +7,7 @@
 * collaborative task that contains language, vision, and action in a virtual environment
 * Teller sees a scene and describes it to drawer via a chatbox
 * Drawer uses this information to place clip art in canvas to re-create the scene
+![](https://github.com/kiruthika-k/Pictionary/blob/master/git_wiki/codraw_img3.PNG)
 * CoDraw dataset1 of ~10K variable-length dialogs consisting of ~138K messages with the drawing history at each step of the dialog.
 * Scene similarity used to evaluate
 * Teller is either
@@ -20,6 +21,7 @@
        * fine-tune with RL <= maintain long-term strategy for long dialog (trained with REINFORCE)
        * output => word/next utterance token/stop
        * change in scene symmetric metric  is reward (no change gives penality)
+![](https://github.com/kiruthika-k/Pictionary/blob/master/git_wiki/codraw_img2.PNG)
 * Drawer is either
   * Human
   * Rule based nearest neighbour
@@ -36,6 +38,7 @@
   * limiting co-adaptation:
       * crosstalk -  training data split in half => joint training process for each agent separately on each half of data but evaluation cross pairs these separately trained agents.
       * => learning generalizable language
-![](https://github.com/kiruthika-k/Pictionary/blob/master/git_wiki/codraw_img2.PNG)
 
-#### Differrence from pictionary
+#### Difference from pictionary
+* information from drawer to guesser not teller to drawer
+* communication by drawing target word not v.v.
