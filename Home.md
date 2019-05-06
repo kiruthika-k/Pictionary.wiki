@@ -12,9 +12,14 @@
 * Teller is either
   * script(replaying human message)
   * Rule based nearest neighbour
+       Fixed order of objects to describe and NN lookup in database for description given clipart
   * scene2seq
+       conditional language model
+       LSTM with information about the ground-truth scene is incorporated both before and after each LSTM cell using attention mechanism
+       The availability of drawings at each round of the recorded dialogs is used to form an auxiliary loss based on predicting these drawings => keep track of which clipart already drawn 
 * Drawer is either
   * Human
   * Rule based nearest neighbour
   * Neural Network
+       teller's most recent message => bidirectional LSTM => feedforward neural network => action
 * cross-talk training and evaluation protocol
