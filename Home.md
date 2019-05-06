@@ -41,4 +41,5 @@
 
 #### Difference from pictionary
 * information from drawer to guesser not teller to drawer
-* communication by drawing target word not v.v.
+* communication by drawing and target is word not v.v.
+
