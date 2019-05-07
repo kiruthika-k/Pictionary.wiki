@@ -43,3 +43,11 @@
 * information from drawer to guesser not teller to drawer
 * communication by drawing and target is word not v.v.
 
+### Learning to Paint with Model-based Deep Reinforcement Learning Zhewei Huang
+* To teach machines to paint like human painters, who can use a few strokes
+* combines the neural renderer and model-based Deep Reinforcement Learning
+![](https://github.com/kiruthika-k/Pictionary/blob/master/git_wiki/paint1.PNG)
+* painting like humans <= the agent to have the ability to decompose the given target image into strokes spatially then paint them on the canvas in correct order => RL
+* fine-grained stroke parameter space, including stroke location and color => Deep Deterministic Policy Gradient (DDPG) is designed for handling continuous action space.
+* efficient painting simulator => use neural network to train an end-to-end renderer which directly maps stroke parameters to stroke paintings.
+![](https://github.com/kiruthika-k/Pictionary/blob/master/git_wiki/paint2.PNG)
